@@ -134,3 +134,16 @@ body.light{--accent:#294478}
 @font-face{font-family:"Google Sans Flex";src:url("fonts/GoogleSansFlex-Bold.woff") format("woff");font-style:normal;font-weight:700;font-display:swap}
 :root{--sans:"Google Sans Flex",Arial,sans-serif;--mono:var(--sans);--display:"Google Sans Flex",Arial,sans-serif}
 .paper-item:last-child{border-bottom:0}
+
+
+/* Clear weight hierarchy: bold section titles, medium labels, light copy. */
+@font-face{font-family:"Google Sans Flex";src:url("fonts/GoogleSansFlex-Light.woff") format("woff");font-style:normal;font-weight:300;font-display:swap}
+body{font-weight:300}
+.about h1{font-size:clamp(56px,7vw,112px);font-weight:700}
+.section-heading h2,.contact-section h2{font-weight:700}
+.topbar nav a,.footer>a:last-child,.kicker,.role,.card-index,.project-top,.timeline-date,.timeline-kind,.paper-meta,.cv-block dt,.outline-button,.focus-note{font-weight:500}
+.skill-card h3,.timeline-body h3,.project-card h3,.education-row h3,.cv-block h3,.paper-body h3{font-weight:500}
+.focus-note b{font-weight:500}
+.lead,.summary,.about-aside p,.skill-card p:last-child,.timeline-body p,.project-card p,.education-row p,.cv-profile>p:last-child,.cv-block p:not(.kicker),.cv-block li,.cv-block dd,.paper-body p,.contact-section>p:not(.kicker),.footer>span{font-weight:300}
+.paper-meta .doi{display:block;font-size:12px;font-weight:300;line-height:1.4;letter-spacing:0;overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:720px){.about h1{font-size:clamp(52px,9.5vw,88px)}}
