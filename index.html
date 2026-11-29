@@ -15,11 +15,9 @@
     <a class="brand" href="#about" aria-label="Ojeon home">Ojeon<span>.</span></a>
     <nav aria-label="Main navigation">
       <a href="#about">ABOUT</a>
-      <a href="#skills">SKILLS</a>
-      <a href="#experience">EXPERIENCE</a>
-      <a href="#research">RESEARCH</a>
+      <a href="#cv">CV</a>
       <a href="#projects">PROJECTS</a>
-      <a href="#education">EDUCATION</a>
+      <a href="#publications">PUBLICATIONS</a>
     </nav>
     <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme"><span aria-hidden="true">☼</span></button>
   </header>
@@ -47,17 +45,18 @@
       </div>
     </section>
 
-    <section class="content-section section-wrap" id="skills">
-      <div class="section-heading"><p class="kicker">01 / TOOLKIT</p><h2>Skills</h2></div>
+    
+    <section class="cv-section" id="cv">
+<section class="content-section section-wrap" id="skills">
+      <div class="section-heading"><p class="kicker">01 / CV · SKILLS</p><h2>Skills</h2></div>
       <div class="skills-grid">
         <article class="skill-card"><p class="card-index">01</p><h3>Forensics &amp; Mobile</h3><p>Android · Wear OS · Linux · SQLite · Filesystem analysis · App artifacts</p></article>
         <article class="skill-card"><p class="card-index">02</p><h3>Privacy &amp; Data</h3><p>CPPG · OWL / RDF · JSON-LD · SHACL · SPARQL · Privacy compliance review</p></article>
         <article class="skill-card"><p class="card-index">03</p><h3>Development</h3><p>Python · JavaScript · Git · Supabase · SQL</p></article>
       </div>
     </section>
-
     <section class="content-section section-wrap" id="experience">
-      <div class="section-heading"><p class="kicker">02 / RESEARCH &amp; LEADERSHIP</p><h2>Experience</h2></div>
+      <div class="section-heading"><p class="kicker">02 / CV · EXPERIENCE</p><h2>Experience</h2></div>
       <div class="timeline">
         <article class="timeline-item"><div class="timeline-date">RESEARCH</div><div class="timeline-body"><h3>Wear OS Digital Forensics</h3><p>Led analysis of a Pixel Watch AVD filesystem and app artifacts. Presented the work as first author at the Korea Digital Forensics Society.</p></div><div class="timeline-kind">FIRST-AUTHOR PRESENTATION</div></article>
         <article class="timeline-item"><div class="timeline-date">INDEPENDENT</div><div class="timeline-body"><h3>Mobile App Security Research</h3><p>Examined authentication artifacts and cross-device session reuse in a mobile app. Reported the finding and confirmed that a patch was applied.</p></div><div class="timeline-kind">RESPONSIBLE DISCLOSURE</div></article>
@@ -65,17 +64,14 @@
         <article class="timeline-item"><div class="timeline-date">LEADERSHIP</div><div class="timeline-body"><h3>SWUFORCE · Vice President</h3><p>Help coordinate digital forensics study activities and academic materials for the Information Security club.</p></div><div class="timeline-kind">SEOUL WOMEN’S UNIVERSITY</div></article>
       </div>
     </section>
-
-    <section class="content-section section-wrap" id="research">
-      <div class="section-heading"><p class="kicker">03 / RESEARCH &amp; PUBLICATIONS</p><h2>Research &amp; Publications</h2></div>
-      <div class="paper-list">
-        <article class="paper-item"><div class="paper-meta"><span>FIRST-AUTHOR PRESENTATION</span><span>KOREA DIGITAL FORENSICS SOCIETY</span></div><div class="paper-body"><h3>Wear OS Filesystem Decryption and App Artifact Analysis</h3><p>Analyzed a Pixel Watch AVD filesystem and app artifacts, with a focus on decryption and automated analysis procedures.</p></div></article>
-        <article class="paper-item"><div class="paper-meta"><span>MANUSCRIPT IN PREPARATION</span><span>MOBILE APP SECURITY</span></div><div class="paper-body"><h3>Authentication Artifacts and Cross-Device Session Reuse in PlayTogether</h3><p>Examined authentication artifacts and tested whether session data could be reused across devices. The issue was reported and a patch was confirmed.</p></div></article>
-      </div>
+    <section class="content-section section-wrap education-section" id="education">
+      <div class="section-heading"><p class="kicker">03 / CV · EDUCATION</p><h2>Education</h2></div>
+      <div class="education-row"><div><h3>Seoul Women’s University</h3><p>B.S. in Information Security · Double major in Personal Information Protection</p></div><span>EXPECTED FEB 2028</span></div>
+      <div class="cert-row"><p class="kicker">CERTIFICATIONS &amp; EXAMS</p><ul><li><span>Certified Personal Information Manager (CPPG)</span><span>2026</span></li><li><span>Digital Forensics Expert, Level 2</span><span>Written exam passed</span></li><li><span>Engineer Information Processing</span><span>Written exam passed</span></li></ul></div>
     </section>
-
-    <section class="content-section section-wrap" id="projects">
-      <div class="section-heading"><p class="kicker">04 / SELECTED WORK</p><h2>Projects</h2></div>
+    </section>
+<section class="content-section section-wrap" id="projects">
+      <div class="section-heading"><p class="kicker">01 / SELECTED WORK</p><h2>Projects</h2></div>
       <div class="projects-grid">
         <article class="project-card"><div class="project-top"><span>01</span><span>WEARABLE FORENSICS</span></div><h3>Wear OS Filesystem &amp; App Artifact Analysis</h3><p>Analyzed a Pixel Watch AVD filesystem and app databases to identify and interpret activity-related artifacts. Built analysis procedures and tooling for the study.</p><div class="project-tags"><span>ANDROID</span><span>LINUX</span><span>PYTHON</span><span>SQLITE</span></div></article>
         <article class="project-card"><div class="project-top"><span>02</span><span>MOBILE APP SECURITY</span></div><h3>Authentication Artifact &amp; Session Reuse</h3><p>Investigated how authentication data behaved across devices, documented the security impact, and followed the issue through vendor remediation.</p><div class="project-tags"><span>ANDROID</span><span>APP ANALYSIS</span><span>DISCLOSURE</span></div></article>
@@ -83,11 +79,24 @@
       </div>
     </section>
 
-    <section class="content-section section-wrap education-section" id="education">
-      <div class="section-heading"><p class="kicker">05 / BACKGROUND</p><h2>Education</h2></div>
-      <div class="education-row"><div><h3>Seoul Women’s University</h3><p>B.S. in Information Security · Double major in Personal Information Protection</p></div><span>EXPECTED FEB 2028</span></div>
-      <div class="cert-row"><p class="kicker">CERTIFICATIONS &amp; EXAMS</p><ul><li><span>Certified Personal Information Manager (CPPG)</span><span>2026</span></li><li><span>Digital Forensics Expert, Level 2</span><span>Written exam passed</span></li><li><span>Engineer Information Processing</span><span>Written exam passed</span></li></ul></div>
+    <section class="content-section section-wrap" id="publications">
+      <div class="section-heading"><p class="kicker">02 / PUBLICATIONS</p><h2>Publications</h2></div>
+      <div class="paper-list">
+        <a class="paper-item paper-link" href="https://doi.org/10.1016/j.cose.2026.104947" target="_blank" rel="noopener noreferrer" aria-label="Open EchoType paper DOI in a new tab">
+          <div class="paper-meta"><span>CO-AUTHOR · COMPUTERS &amp; SECURITY</span><span>2026 · DOI 10.1016/j.cose.2026.104947</span></div>
+          <div class="paper-body"><h3>EchoType: Identity Recognition from Typing-Induced Ultrasonic Reflections</h3><p>Peer-reviewed research on identity recognition using ultrasonic reflections generated during ordinary typing.</p></div>
+        </a>
+        <a class="paper-item paper-link" href="https://doi.org/10.22798/KDFS.2025.19.5.76" target="_blank" rel="noopener noreferrer" aria-label="Open Wear OS forensics paper DOI in a new tab">
+          <div class="paper-meta"><span>CO-FIRST AUTHOR · JOURNAL OF DIGITAL FORENSICS</span><span>2025 · DOI 10.22798/KDFS.2025.19.5.76</span></div>
+          <div class="paper-body"><h3>Development of an Emulator-Based Forensic Tool for Wear OS File System Decryption and Automatic Analysis of App Artifacts</h3><p>Developed and evaluated an emulator-based workflow for decrypting a Wear OS file system and analyzing app artifacts.</p></div>
+        </a>
+        <article class="paper-item">
+          <div class="paper-meta"><span>MANUSCRIPT IN PREPARATION</span><span>MOBILE APP SECURITY</span></div>
+          <div class="paper-body"><h3>PlayTogether Authentication Artifact Vulnerability Analysis</h3><p>First-author research on authentication artifacts and cross-device session reuse. Manuscript in preparation.</p></div>
+        </article>
+      </div>
     </section>
+
 
     <section class="contact-section section-wrap" id="contact">
       <p class="kicker">CONTACT</p>
