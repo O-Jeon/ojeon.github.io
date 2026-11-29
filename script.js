@@ -1,9 +1,16 @@
-document.querySelectorAll('a[href^="#"]').forEach((link) => {
-  link.addEventListener('click', (event) => {
-    const target = document.querySelector(link.getAttribute('href'));
-    if (!target) return;
-    event.preventDefault();
-    target.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-    history.replaceState(null, '', link.getAttribute('href'));
-  });
+const themeButton = document.getElementById('theme-toggle');
+const savedTheme = localStorage.getItem('ojeon-theme');
+if (savedTheme === 'light') document.body.classList.add('light');
+
+function updateThemeControl() {
+  const isLight = document.body.classList.contains('light');
+  themeButton.setAttribute('aria-label', isLight ? 'Switch to dark theme' : 'Switch to light theme');
+  themeButton.innerHTML = isLight ? '<span aria-hidden="true">☾</span>' : '<span aria-hidden="true">☼</span>';
+}
+
+updateThemeControl();
+themeButton.addEventListener('click', () => {
+  document.body.classList.toggle('light');
+  localStorage.setItem('ojeon-theme', document.body.classList.contains('light') ? 'light' : 'dark');
+  updateThemeControl();
 });
