@@ -34,3 +34,15 @@ body{font-size:16px}
 body.light{--accent:#294478}
 .light .outline-button:hover{color:var(--accent)}
 @media(max-width:720px){.topbar nav a{font-size:11px;letter-spacing:.02em}.kicker{font-size:12px}.outline-button{font-size:11px}.footer>span{font-size:9px}}
+
+
+/* Licensed webfont kit: BAR SADY for interface and copy, Klopfzeichen for headings. */
+@font-face{font-family:"BAR SADY";src:url("fonts/BARSADYRegular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"BAR SADY";src:url("fonts/BARSADYMedium.woff2") format("woff2");font-style:normal;font-weight:500;font-display:swap}
+@font-face{font-family:"BAR SADY";src:url("fonts/BARSADYBold.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:"Klopfzeichen";src:url("fonts/KlopfzeichenMedium.woff2") format("woff2");font-style:normal;font-weight:500;font-display:swap}
+@font-face{font-family:"Klopfzeichen";src:url("fonts/KlopfzeichenExtraBold.woff2") format("woff2");font-style:normal;font-weight:800;font-display:swap}
+:root{--sans:"BAR SADY",Arial,sans-serif;--mono:var(--sans);--display:"Klopfzeichen",Georgia,serif}
+.brand,.monogram,.about h1,.section-heading h2,.skill-card h3,.timeline-body h3,.project-card h3,.education-row h3,.contact-section h2{font-family:var(--display)}
+.about h1,.contact-section h2{font-weight:800}
+.section-heading h2,.skill-card h3,.timeline-body h3,.project-card h3,.education-row h3{font-weight:500}
