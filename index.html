@@ -6,20 +6,23 @@
   <meta name="theme-color" content="#090909">
   <meta name="description" content="Juhyeon Kim (Ojeon) — Digital forensics and privacy portfolio.">
   <title>Juhyeon Kim — Ojeon</title>
-  <link rel="stylesheet" href="styles.css?v=20261129-google-sans-hierarchy">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261220-responsive">
+  <link rel="stylesheet" href="mobile.css?v=20261220" media="(max-width: 767px)">
+  <script src="script.js?v=20261220" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#about">Skip to content</a>
   <header class="topbar">
     <a class="brand" href="#about" aria-label="Ojeon home">Ojeon<span>.</span></a>
-    <nav aria-label="Main navigation">
+    <nav id="site-navigation" aria-label="Main navigation">
       <a href="#about">ABOUT</a>
       <a href="#cv">CV</a>
       <a href="#projects">PROJECTS</a>
       <a href="#publications">PUBLICATIONS</a>
+      <a href="#contact">CONTACT</a>
     </nav>
     <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme"><span aria-hidden="true">☼</span></button>
+    <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation"><span class="menu-line"></span><span class="menu-line"></span><span class="menu-line"></span></button>
   </header>
 
   <main>
@@ -33,6 +36,7 @@
         <div class="focus-note"><b>CURRENT FOCUS</b><span>Mobile &amp; wearable forensics · Privacy protection</span></div>
         <div class="action-row">
           <a class="outline-button" href="https://github.com/O-Jeon" target="_blank" rel="noreferrer"><span aria-hidden="true">⌘</span> GITHUB</a>
+          <a class="outline-button" href="https://www.linkedin.com/in/juhyeon-kim-414583368" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span> LINKEDIN</a>
           <a class="outline-button" href="#projects"><span aria-hidden="true">↓</span> SELECTED PROJECTS</a>
         </div>
       </div>
@@ -88,8 +92,13 @@
     <section class="contact-section section-wrap" id="contact">
       <p class="kicker">CONTACT</p>
       <h2>More about my work</h2>
-      <p>Research notes and code are collected on GitHub.</p>
-      <a class="outline-button" href="https://github.com/O-Jeon" target="_blank" rel="noreferrer">GITHUB PROFILE <span aria-hidden="true">↗</span></a>
+      <p>Connect with me or get in touch by email.</p>
+      <div class="contact-links">
+        <a class="outline-button" href="https://github.com/O-Jeon" target="_blank" rel="noopener noreferrer">GITHUB <span aria-hidden="true">↗</span></a>
+        <a class="outline-button" href="https://www.linkedin.com/in/juhyeon-kim-414583368" target="_blank" rel="noopener noreferrer">LINKEDIN <span aria-hidden="true">↗</span></a>
+        <a class="outline-button email-link" href="mailto:o_jeon92@naver.com"><span aria-hidden="true">✉</span> <span>o_jeon92@naver.com</span></a>
+        <a class="outline-button email-link" href="mailto:0j30n.29@gmail.com"><span aria-hidden="true">✉</span> <span>0j30n.29@gmail.com</span></a>
+      </div>
     </section>
   </main>
   <footer class="footer"><a class="brand" href="#about">Ojeon<span>.</span></a><span>JUHYEON KIM · SEOUL WOMEN’S UNIVERSITY · SEOUL, SOUTH KOREA</span><a href="#about">BACK TO TOP ↑</a></footer>
